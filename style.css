@@ -1,0 +1,72 @@
+/* Header */
+header {
+  background: #111;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.hero h2 span {
+  color: yellow;
+}
+
+.btn {
+  margin-top: 20px;
+  background: black;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* About */
+.about,
+.skills,
+.projects,
+.contact {
+  padding: 40px;
+  text-align: center;
+}
+
+.skills ul {
+  list-style: none;
+}
+
+.skills li {
+  display: inline-block;
+  background: #ddd;
+  padding: 10px 15px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project-card {
+  background: #f2f2f2;
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+  background: #111;
+  color: white;
+}
